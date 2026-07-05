@@ -1,0 +1,52 @@
+/* Shared column widths — keep in sync with TableRow.module.css */
+:root {
+  --col-amount:   240px;
+  --col-status:   110px;
+  --col-due-date: 120px;
+  --col-actions:   48px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+  width: 100%;
+  height: 40px;
+  padding-inline: 16px;
+  background-color: var(--pd-color-surface-default);
+  border-bottom: 1px solid var(--pd-color-border-default);
+  box-sizing: border-box;
+}
+
+.cell {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);   /* 12px */
+  font-weight: 600;
+  color: var(--pd-color-text-secondary);
+  white-space: nowrap;
+}
+
+/* ── Column widths ───────────────────────────────────────── */
+
+.vendor  { flex: 1; }
+
+.amount  {
+  width: var(--col-amount);
+  flex-shrink: 0;
+  text-align: right;
+}
+
+.status  {
+  width: var(--col-status);
+  flex-shrink: 0;
+}
+
+.dueDate {
+  width: var(--col-due-date);
+  flex-shrink: 0;
+}
+
+.actions {
+  width: var(--col-actions);
+  flex-shrink: 0;
+}

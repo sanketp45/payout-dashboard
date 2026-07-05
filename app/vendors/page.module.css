@@ -1,0 +1,37 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Heading row ─────────────────────────────────────────── */
+
+.headingRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.heading {
+  margin: 0;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-3xl);
+  font-weight: 600;
+  color: var(--pd-color-text-primary);
+}
+
+/* ── Stat cards ──────────────────────────────────────────── */
+
+.statCards {
+  display: flex;
+  gap: 12px;
+}
+
+/* ── Table ───────────────────────────────────────────────── */
+
+.table {
+  background-color: var(--pd-color-surface-default);
+  border: 1px solid var(--pd-color-border-default);
+  border-radius: var(--pd-radius-md);
+  overflow: hidden;
+}

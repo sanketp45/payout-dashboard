@@ -1,0 +1,186 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── Heading row ─────────────────────────────────────────── */
+
+.headingRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.heading {
+  margin: 0;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-3xl);   /* 28px */
+  font-weight: 600;
+  color: var(--pd-color-text-primary);
+}
+
+/* ── Summary bar ─────────────────────────────────────────── */
+
+.summaryBar {
+  display: flex;
+  align-items: stretch;
+  background-color: var(--pd-color-surface-default);
+  border: 1px solid var(--pd-color-border-default);
+  border-radius: var(--pd-radius-md);
+  padding: 20px 24px;
+}
+
+.summaryCell {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+
+.summaryContent {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.summaryLabel {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);   /* 12px */
+  font-weight: 600;
+  color: var(--pd-color-text-secondary);
+}
+
+.summaryValue {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xl);   /* 20px */
+  font-weight: 700;
+  color: var(--pd-color-text-primary);
+}
+
+.summaryDivider {
+  display: block;
+  width: 1px;
+  align-self: stretch;
+  background-color: var(--pd-color-border-default);
+  flex-shrink: 0;
+  margin-inline: 24px;
+}
+
+/* ── Table ───────────────────────────────────────────────── */
+
+.table {
+  background-color: var(--pd-color-surface-default);
+  border: 1px solid var(--pd-color-border-default);
+  border-radius: var(--pd-radius-md);
+  overflow: hidden;
+}
+
+/* ── Column widths ───────────────────────────────────────── */
+
+.colVendor  { flex: 1; min-width: 0; }
+.colAmount  { width: 140px; flex-shrink: 0; }
+.colReason  { width: 190px; flex-shrink: 0; }
+.colDate    { width: 150px; flex-shrink: 0; }
+.colRetry   { width: 90px;  flex-shrink: 0; }
+.colActions { width: 172px; flex-shrink: 0; }
+
+/* ── Header row ──────────────────────────────────────────── */
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  height: 40px;
+  padding-inline: 16px;
+  border-bottom: 1px solid var(--pd-color-border-default);
+  box-sizing: border-box;
+}
+
+.col {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);   /* 12px */
+  font-weight: 600;
+  color: var(--pd-color-text-secondary);
+  white-space: nowrap;
+}
+
+/* ── Data rows ───────────────────────────────────────────── */
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  height: 56px;
+  padding-inline: 16px;
+  border-bottom: 1px solid var(--pd-color-border-default);
+  box-sizing: border-box;
+  transition: background-color 120ms ease;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row:hover {
+  background-color: rgb(from var(--pd-color-border-default) r g b / 0.4);
+}
+
+.cell {
+  display: flex;
+  align-items: center;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);   /* 14px */
+  color: var(--pd-color-text-secondary);
+  white-space: nowrap;
+}
+
+/* Vendor cell */
+
+.colVendor.cell {
+  gap: 10px;
+}
+
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--pd-radius-full);
+  font-family: var(--pd-font-family);
+  font-size: 13px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.vendorName {
+  font-weight: 600;
+  color: var(--pd-color-text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Amount cell */
+
+.colAmount.cell {
+  justify-content: flex-end;
+}
+
+.amount {
+  font-weight: 700;
+  color: var(--pd-color-text-primary);
+}
+
+/* Retry Count cell */
+
+.colRetry.cell {
+  justify-content: center;
+}
+
+/* Actions cell */
+
+.colActions.cell {
+  gap: 8px;
+}

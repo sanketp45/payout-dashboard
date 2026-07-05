@@ -1,0 +1,56 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  width: 260px;
+  height: 100%;
+  padding: 20px 16px;
+  background-color: var(--pd-color-surface-default);
+  border-right: 1px solid var(--pd-color-border-default);
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+/* ── Logo area ───────────────────────────────────────────────────── */
+
+.logoArea {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding-inline: 4px;
+}
+
+.logoBadge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--pd-radius-sm);
+  background-color: var(--pd-color-brand-primary);
+  color: var(--pd-color-text-inverse);
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.logoName {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);
+  font-weight: 600;
+  color: var(--pd-color-text-primary);
+  white-space: nowrap;
+}
+
+/* ── Nav ─────────────────────────────────────────────────────────── */
+
+.topNav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bottom {
+  margin-top: auto;
+}

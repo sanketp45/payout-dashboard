@@ -1,0 +1,56 @@
+/* Column widths — must match VendorTableRow.module.css */
+:root {
+  --vcol-bank-status: 172px;
+  --vcol-last-payout: 172px;
+  --vcol-this-month:  152px;
+  --vcol-pending:     152px;
+  --vcol-actions:     100px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  height: 56px;
+  padding-inline: 20px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  background-color: var(--pd-color-surface-subtle, #f8f9fb);
+  border-bottom: 1px solid var(--pd-color-border-default);
+  box-sizing: border-box;
+}
+
+.cell {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  font-weight: 600;
+  color: var(--pd-color-text-secondary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.vendor {
+  flex: 1;
+  min-width: 180px;
+}
+
+.bankStatus {
+  width: var(--vcol-bank-status);
+}
+
+.lastPayout {
+  width: var(--vcol-last-payout);
+}
+
+.thisMonth {
+  width: var(--vcol-this-month);
+  text-align: right;
+}
+
+.pending {
+  width: var(--vcol-pending);
+  text-align: right;
+}
+
+.actions {
+  width: var(--vcol-actions);
+}

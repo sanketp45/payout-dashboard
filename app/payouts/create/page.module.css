@@ -1,0 +1,237 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Back link + heading ─────────────────────────────── */
+
+.headingArea {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);
+  font-weight: 500;
+  color: var(--pd-color-text-secondary);
+  text-decoration: none;
+  width: fit-content;
+  transition: color 120ms ease;
+}
+
+.backLink:hover {
+  color: var(--pd-color-text-primary);
+}
+
+.heading {
+  margin: 0;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-3xl);   /* 28px */
+  font-weight: 600;
+  color: var(--pd-color-text-primary);
+}
+
+/* ── Card ────────────────────────────────────────────── */
+
+.card {
+  background-color: var(--pd-color-surface-default);
+  border: 1px solid var(--pd-color-border-default);
+  border-radius: var(--pd-radius-lg);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Section ─────────────────────────────────────────── */
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-md);   /* 16px */
+  font-weight: 600;
+  color: var(--pd-color-text-primary);
+}
+
+.fieldGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--pd-color-border-default);
+  margin: 0;
+}
+
+/* ── Tabs ────────────────────────────────────────────── */
+
+.tabs {
+  display: inline-flex;
+  background-color: var(--pd-color-surface-subtle);
+  border-radius: var(--pd-radius-sm);
+  padding: 4px;
+}
+
+.tab {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);
+  font-weight: 500;
+  color: var(--pd-color-text-secondary);
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
+}
+
+.tabActive {
+  background-color: var(--pd-color-surface-default);
+  color: var(--pd-color-text-primary);
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Vendor list (Manual Entry) ──────────────────────── */
+
+.vendorList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vendorHeader {
+  display: grid;
+  grid-template-columns: 1fr 1fr 40px;
+  gap: 16px;
+}
+
+.vendorHeaderSingle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.colLabel {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);   /* 12px */
+  font-weight: 600;
+  color: var(--pd-color-text-secondary);
+}
+
+.vendorRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr 40px;
+  gap: 16px;
+  align-items: start;
+}
+
+.vendorRowSingle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+/* Input component renders an empty <label> when label="" — hide it
+   so the field aligns flush with the column header above */
+.vendorRow label:empty {
+  display: none;
+}
+
+.removeBtn {
+  height: 40px;
+  width: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: none;
+  border-radius: var(--pd-radius-sm);
+  background-color: var(--pd-color-status-error-bg);
+  color: var(--pd-color-feedback-error);
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.removeBtn:hover {
+  background-color: color-mix(in srgb, var(--pd-color-feedback-error) 20%, transparent);
+}
+
+/* ── CSV file state ──────────────────────────────────── */
+
+.fileInput {
+  display: none;
+}
+
+.csvFileName {
+  margin: 8px 0 0;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);
+  color: var(--pd-color-text-secondary);
+}
+
+.csvError {
+  margin: 8px 0 0;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  color: var(--pd-color-status-error);
+}
+
+/* ── Upload area (CSV tab) ───────────────────────────── */
+
+.uploadArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 40px;
+  border: 1.5px dashed var(--pd-color-border-strong);
+  border-radius: var(--pd-radius-md);
+  background-color: var(--pd-color-surface-subtle);
+}
+
+.uploadIcon {
+  color: var(--pd-color-text-secondary);
+}
+
+.uploadText {
+  margin: 0;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);
+  font-weight: 500;
+  color: var(--pd-color-text-primary);
+}
+
+.uploadSub {
+  margin: 0;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  color: var(--pd-color-text-secondary);
+}
+
+/* ── Action row ──────────────────────────────────────── */
+
+.actionRow {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--pd-color-border-default);
+}

@@ -1,0 +1,304 @@
+/* ── Grid container ──────────────────────────────────────────────────────── */
+
+.grid {
+  background: var(--pd-color-surface-default);
+  border-radius: var(--pd-radius-md);
+  overflow: hidden;
+}
+
+/* ── Rows & dividers ─────────────────────────────────────────────────────── */
+
+.row {
+  display: flex;
+  align-items: stretch;
+}
+
+.hdiv {
+  height: 1px;
+  background: var(--pd-color-border-default);
+}
+
+
+.col {
+  flex: 1;
+  min-width: 0;
+  padding: 28px 32px;
+}
+
+.colInner {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+}
+
+/* ── Panel header ────────────────────────────────────────────────────────── */
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.headLeft {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.headTitle {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);
+  font-weight: 600;
+  color: var(--pd-color-text-primary);
+}
+
+.infoIcon {
+  font-size: 11px;
+  line-height: 1;
+  color: var(--pd-color-text-primary); /* #1A1A1A — 17.4:1 on white, WCAG AAA */
+  flex-shrink: 0;
+}
+
+.headRight {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  color: var(--pd-color-text-secondary);
+  white-space: nowrap;
+}
+
+/* ── Panel footer ────────────────────────────────────────────────────────── */
+
+.foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.viewMore {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  font-weight: 600;
+  color: var(--pd-color-brand-primary);
+  text-decoration: none;
+}
+
+.viewMore:hover {
+  text-decoration: underline;
+}
+
+.updated {
+  font-family: var(--pd-font-family);
+  font-size: 11px;
+  color: var(--pd-color-text-secondary);
+}
+
+/* ── Stacked bar (Payouts) ───────────────────────────────────────────────── */
+
+.stackedBar {
+  display: flex;
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  gap: 2px;
+}
+
+.barSeg {
+  height: 100%;
+  min-width: 2px;
+}
+
+/* ── Legend ──────────────────────────────────────────────────────────────── */
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+}
+
+.legendRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legendLabel {
+  flex: 1;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  color: var(--pd-color-text-secondary);
+}
+
+.legendAmt {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  font-weight: 600;
+  color: var(--pd-color-text-primary);
+}
+
+/* ── Metric + chart panels ───────────────────────────────────────────────── */
+
+.metricRow {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.metricVal {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-2xl);
+  font-weight: 700;
+  color: var(--pd-color-text-primary);
+  white-space: nowrap;
+}
+
+.metricSub {
+  font-family: var(--pd-font-family);
+  font-size: 11px;
+  color: var(--pd-color-text-secondary);
+  white-space: nowrap;
+}
+
+.chartWrap {
+  flex: 1;
+  min-height: 120px;
+}
+
+/* ── Failed payouts ──────────────────────────────────────────────────────── */
+
+.failedList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+
+.failedRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.failedInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.failedAmt {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);
+  font-weight: 600;
+  color: var(--pd-color-text-primary);
+}
+
+.failedMeta {
+  font-family: var(--pd-font-family);
+  font-size: 11px;
+  color: var(--pd-color-text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 220px;
+}
+
+.failedBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 22px;
+  padding-inline: 8px;
+  border-radius: var(--pd-radius-xs);
+  background-color: var(--pd-color-status-error-bg);
+  color: var(--pd-color-status-error-text);
+  font-family: var(--pd-font-family);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ── New vendors (big count) ─────────────────────────────────────────────── */
+
+.bigCountRow {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.bigCount {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-4xl);
+  font-weight: 700;
+  color: var(--pd-color-text-primary);
+}
+
+.bigCountSub {
+  font-family: var(--pd-font-family);
+  font-size: 11px;
+  color: var(--pd-color-text-secondary);
+}
+
+
+/* ── Top vendors ─────────────────────────────────────────────────────────── */
+
+.vendorList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+}
+
+.vendorRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.vendorInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.vendorName {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  font-weight: 600;
+  color: var(--pd-color-text-primary);
+}
+
+.vendorEmail {
+  font-family: var(--pd-font-family);
+  font-size: 11px;
+  color: var(--pd-color-text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+}
+
+.vendorAmt {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  font-weight: 600;
+  color: var(--pd-color-text-primary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}

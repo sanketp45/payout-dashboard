@@ -1,0 +1,44 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding-inline: var(--pd-radius-sm); /* 8px */
+  border-radius: var(--pd-radius-xs);  /* 4px */
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);   /* 12px */
+  font-weight: 500;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+/* ── Variants ────────────────────────────────────────────────── */
+
+.paid {
+  background-color: var(--pd-color-status-success-bg);
+  color: var(--pd-color-status-success-text);
+}
+
+.pending {
+  background-color: var(--pd-color-status-warning-bg);
+  color: var(--pd-color-status-warning-text);
+}
+
+.failed {
+  background-color: var(--pd-color-status-error-bg);
+  color: var(--pd-color-status-error-text);
+}
+
+.processing {
+  background-color: var(--pd-color-status-neutral-bg);
+  color: var(--pd-color-status-neutral-text);
+}
+
+.verified {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.unverified {
+  background-color: #fee2e2;
+  color: #991b1b;
+}

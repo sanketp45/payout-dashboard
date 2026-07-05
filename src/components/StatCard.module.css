@@ -1,0 +1,88 @@
+.card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  /* no background or border — sits inside a container row */
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+/* ── Label ───────────────────────────────────────────────────── */
+.label {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);   /* 12px */
+  font-weight: 600;
+  color: var(--pd-color-text-secondary);
+  white-space: normal;
+  line-height: 1.3;
+}
+
+/* ── Middle row: value + trend pill ──────────────────────────── */
+.midRow {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.value {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xl);   /* 20px */
+  font-weight: 700;
+  color: var(--pd-color-text-primary);
+  white-space: nowrap;
+}
+
+/* ── Trend pill ──────────────────────────────────────────────── */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 7px;
+  border-radius: var(--pd-radius-full);
+  font-family: var(--pd-font-family);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.pillPositive {
+  background-color: var(--pd-color-status-success-bg);
+  color: var(--pd-color-status-success-text);
+}
+
+.pillNegative {
+  background-color: var(--pd-color-status-warning-bg);
+  color: var(--pd-color-status-warning-text);
+}
+
+.arrow {
+  width: 8px;
+  height: 6px;
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+/* ── Sub-label ───────────────────────────────────────────────── */
+.sub {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);   /* 12px */
+  font-weight: 400;
+  color: var(--pd-color-text-secondary);
+  white-space: nowrap;
+}
+
+/* ── Sparkline ───────────────────────────────────────────────── */
+.sparkline {
+  width: 80px;
+  height: 44px;
+  flex-shrink: 0;
+  overflow: visible;
+}

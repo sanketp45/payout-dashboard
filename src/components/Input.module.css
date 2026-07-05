@@ -1,0 +1,70 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* ── Label ───────────────────────────────────────────────── */
+
+.label {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);   /* 12px */
+  font-weight: 600;
+  color: var(--pd-color-text-primary);
+}
+
+.wrapperDisabled .label {
+  color: var(--pd-color-text-disabled);
+}
+
+/* ── Input field ─────────────────────────────────────────── */
+
+.input {
+  width: 100%;
+  height: 40px;
+  padding-inline: 12px;
+  box-sizing: border-box;
+  border: 1px solid var(--pd-color-border-default);
+  border-radius: var(--pd-radius-sm);
+  background-color: var(--pd-color-surface-default);
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);   /* 14px */
+  color: var(--pd-color-text-primary);
+  outline: none;
+  transition: border-color 120ms ease, background-color 120ms ease;
+}
+
+.input::placeholder {
+  color: var(--pd-color-text-secondary);
+}
+
+/* Focused — only when not in error state */
+.input:focus:not(.inputError) {
+  border-color: var(--pd-color-brand-primary);
+  background-color: rgb(from var(--pd-color-brand-primary) r g b / 0.05);
+}
+
+/* ── Error state ─────────────────────────────────────────── */
+
+.inputError {
+  border-color: var(--pd-color-status-error);
+}
+
+.errorMsg {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);   /* 12px */
+  color: var(--pd-color-status-error-text);
+}
+
+/* ── Disabled state ──────────────────────────────────────── */
+
+.input:disabled {
+  background-color: var(--pd-color-surface-subtle);
+  color: var(--pd-color-text-disabled);
+  border-color: var(--pd-color-border-default);
+  cursor: not-allowed;
+}
+
+.input:disabled::placeholder {
+  color: var(--pd-color-text-disabled);
+}

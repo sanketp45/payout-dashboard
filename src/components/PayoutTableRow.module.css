@@ -1,0 +1,158 @@
+/* Column widths — keep in sync with PayoutTableHeaderRow.module.css */
+:root {
+  --payout-col-amount:   120px;
+  --payout-col-status:   120px;
+  --payout-col-date:     110px;
+  --payout-col-note:     180px;
+  --payout-col-actions:   96px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  min-height: 64px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--pd-color-border-default);
+  box-sizing: border-box;
+  transition: background-color 120ms ease;
+}
+
+.row:hover {
+  background-color: rgb(from var(--pd-color-border-default) r g b / 0.4);
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+/* ── Cells ───────────────────────────────────────────────── */
+
+.cell {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);   /* 14px */
+  color: var(--pd-color-text-primary);
+  flex-shrink: 0;
+}
+
+.vendor {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+.vendorInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.vendorName {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.batch {
+  font-size: var(--pd-font-size-xs);   /* 12px */
+  color: var(--pd-color-text-secondary);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.amount {
+  width: var(--payout-col-amount);
+  text-align: right;
+  font-weight: 700;
+}
+
+.status { width: var(--payout-col-status); }
+
+.dueDate {
+  width: var(--payout-col-date);
+  color: var(--pd-color-text-secondary);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.created {
+  width: var(--payout-col-date);
+  color: var(--pd-color-text-secondary);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.note {
+  width: var(--payout-col-note);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--pd-color-text-secondary);
+  font-weight: 400;
+  font-size: var(--pd-font-size-xs);
+}
+
+.actions {
+  width: var(--payout-col-actions);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+/* ── Avatar ──────────────────────────────────────────────── */
+
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--pd-radius-full);
+  font-family: var(--pd-font-family);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  flex-shrink: 0;
+}
+
+/* ── Action buttons ──────────────────────────────────────── */
+
+.dash {
+  color: var(--pd-color-text-secondary);
+  font-size: var(--pd-font-size-sm);
+}
+
+.actionBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding-inline: 14px;
+  border-radius: var(--pd-radius-xs);
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 120ms ease;
+  white-space: nowrap;
+}
+
+.actionBtn:hover { opacity: 0.82; }
+
+.payBtn {
+  border: none;
+  background-color: var(--pd-color-brand-primary);
+  color: #fff;
+}
+
+.retryBtn {
+  background-color: transparent;
+  color: var(--pd-color-status-error-text, #991b1b);
+  border: 1px solid var(--pd-color-status-error-text, #991b1b);
+}

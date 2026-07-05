@@ -1,0 +1,16 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 56px;
+  padding-inline: 20px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  background: var(--pd-color-surface-default);
+  border-bottom: 1px solid var(--pd-color-border-default);
+  box-sizing: border-box;
+}
+
+.search {
+  flex: 1;
+}

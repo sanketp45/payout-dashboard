@@ -1,0 +1,41 @@
+.wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding-inline: 12px;
+  background-color: var(--pd-color-surface-subtle, #f7f9fc);
+  border: 1px solid var(--pd-color-border-default);
+  border-radius: var(--pd-radius-sm);
+  box-sizing: border-box;
+  transition: border-color 150ms ease;
+}
+
+.wrap:focus-within {
+  border-color: var(--pd-color-brand-primary);
+}
+
+.icon {
+  color: var(--pd-color-text-secondary);
+  flex-shrink: 0;
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  color: var(--pd-color-text-primary);
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--pd-color-text-disabled);
+}
+
+/* remove native search clear button */
+.input::-webkit-search-cancel-button {
+  display: none;
+}

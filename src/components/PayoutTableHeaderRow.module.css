@@ -1,0 +1,44 @@
+/* Column widths — keep in sync with PayoutTableRow.module.css */
+:root {
+  --payout-col-amount:   120px;
+  --payout-col-status:   120px;
+  --payout-col-date:     110px;
+  --payout-col-note:     180px;
+  --payout-col-actions:   96px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  height: 40px;
+  padding-inline: 16px;
+  background-color: var(--pd-color-surface-subtle);
+  border-bottom: 1px solid var(--pd-color-border-default);
+  box-sizing: border-box;
+}
+
+.cell {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);   /* 12px */
+  font-weight: 600;
+  color: var(--pd-color-text-secondary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ── Column widths ───────────────────────────────────────── */
+
+.vendor  { flex: 1; }
+
+.amount  {
+  width: var(--payout-col-amount);
+  text-align: right;
+}
+
+.status  { width: var(--payout-col-status); }
+.dueDate { width: var(--payout-col-date); }
+.created { width: var(--payout-col-date); }
+.note    { width: var(--payout-col-note); }
+.actions { width: var(--payout-col-actions); }

@@ -1,0 +1,98 @@
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* ── Left pills ──────────────────────────────────────────────────── */
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding-inline: 10px;
+  border: 1px solid var(--pd-color-border-default);
+  border-radius: var(--pd-radius-sm);
+  background: transparent;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  font-weight: 500;
+  color: var(--pd-color-text-primary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 150ms ease;
+}
+
+.pill:hover {
+  background-color: var(--pd-color-surface-subtle);
+}
+
+.pillActive {
+  background-color: #f7f9fc;
+  font-weight: 600;
+}
+
+.sep {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  color: var(--pd-color-text-secondary);
+  padding-inline: 2px;
+}
+
+/* ── Right actions ───────────────────────────────────────────────── */
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btnSecondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: 92px;
+  border: none;
+  border-radius: 8px;
+  background: #e5e5e5;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);
+  font-weight: 500;
+  color: var(--pd-color-text-primary);
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.btnSecondary:hover {
+  background-color: #d8d8d8;
+}
+
+.btnGhost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding-inline: 14px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);
+  font-weight: 500;
+  color: var(--pd-color-text-secondary);
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.btnGhost:hover {
+  background-color: var(--pd-color-surface-subtle);
+}

@@ -1,0 +1,88 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Heading ─────────────────────────────────────────────────────── */
+
+.heading {
+  margin: 0;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-3xl);   /* 28px */
+  font-weight: 700;
+  color: var(--pd-color-text-primary);
+  letter-spacing: -0.3px;
+}
+
+/* ── Stat card row ───────────────────────────────────────────────── */
+
+.statRow {
+  display: flex;
+  align-items: stretch;
+  background-color: var(--pd-color-surface-default);
+  border: 1px solid var(--pd-color-border-default);
+  border-radius: var(--pd-radius-md);
+  padding: 24px;
+  gap: 0;
+}
+
+.statCell {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  gap: 0;
+}
+
+.statDivider {
+  display: block;
+  width: 1px;
+  align-self: stretch;
+  background-color: var(--pd-color-border-default);
+  flex-shrink: 0;
+  margin-inline: 24px;
+}
+
+/* ── Section (Recent Payouts) ────────────────────────────────────── */
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-md);
+  font-weight: 600;
+  color: var(--pd-color-text-primary);
+}
+
+.viewAll {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  font-weight: 400;
+  color: var(--pd-color-brand-primary);
+  text-decoration: none;
+}
+
+.viewAll:hover {
+  text-decoration: underline;
+}
+
+/* ── Table container ─────────────────────────────────────────────── */
+
+.table {
+  background-color: var(--pd-color-surface-default);
+  border: 1px solid var(--pd-color-border-default);
+  border-radius: var(--pd-radius-md);
+  overflow: hidden;
+}

@@ -1,0 +1,204 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Top row ─────────────────────────────────────────────── */
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);
+  font-weight: 500;
+  color: var(--pd-color-text-secondary);
+  text-decoration: none;
+  transition: color 120ms ease;
+}
+
+.backLink:hover {
+  color: var(--pd-color-text-primary);
+}
+
+.actionGroup {
+  display: flex;
+  gap: 12px;
+}
+
+/* ── Two-column layout ───────────────────────────────────── */
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 0.667fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.leftCol,
+.rightCol {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── Card ────────────────────────────────────────────────── */
+
+.card {
+  background-color: var(--pd-color-surface-default);
+  border: 1px solid var(--pd-color-border-default);
+  border-radius: var(--pd-radius-lg);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cardTitle {
+  margin: 0;
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-md);
+  font-weight: 600;
+  color: var(--pd-color-text-primary);
+}
+
+/* ── Detail grid (label / value pairs) ──────────────────── */
+
+.detailGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--pd-color-border-default);
+}
+
+.detailRow:first-child {
+  padding-top: 0;
+}
+
+.detailRow:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.detailLabel {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);
+  color: var(--pd-color-text-secondary);
+  flex-shrink: 0;
+}
+
+.detailValue {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);
+  font-weight: 500;
+  color: var(--pd-color-text-primary);
+  text-align: right;
+}
+
+/* ── Status Timeline ─────────────────────────────────────── */
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.timelineStep {
+  display: grid;
+  grid-template-columns: 12px 1fr;
+  column-gap: 16px;
+  position: relative;
+}
+
+/* Vertical connector drawn as a pseudo-element above each dot (except first) */
+.connector {
+  position: absolute;
+  top: -20px;
+  left: 5px;        /* center of 12px dot column */
+  width: 2px;
+  height: 24px;
+}
+
+.connectorDone {
+  background-color: var(--pd-color-status-success-text);
+}
+
+.connectorUpcoming {
+  background-color: var(--pd-color-border-strong);
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.dot_done {
+  background-color: var(--pd-color-status-success-text);
+}
+
+.dot_active {
+  background-color: var(--pd-color-status-neutral-text);
+}
+
+.dot_upcoming {
+  background-color: var(--pd-color-border-strong);
+}
+
+.stepText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-bottom: 20px;
+}
+
+.timelineStep:last-child .stepText {
+  padding-bottom: 0;
+}
+
+.stepLabel {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-sm);
+  font-weight: 500;
+  color: var(--pd-color-text-primary);
+}
+
+.stepDate {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  color: var(--pd-color-text-secondary);
+}
+
+/* ── Status card ─────────────────────────────────────────── */
+
+.statusCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lastUpdated {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);
+  color: var(--pd-color-text-secondary);
+}
