@@ -136,7 +136,7 @@ export default function PayoutsPage() {
   }
 
   return (
-    <DashboardLayout>
+    <DashboardLayout activeItem="Payouts">
       <div className={styles.page}>
         {/* Heading row */}
         <div className={styles.headingRow}>

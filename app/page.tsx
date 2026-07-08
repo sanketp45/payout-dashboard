@@ -5,7 +5,7 @@ import styles from './page.module.css';
 
 export default function Home() {
   return (
-    <DashboardLayout>
+    <DashboardLayout activeItem="Dashboard">
       <div className={styles.page}>
         {/* Heading */}
         <h1 className={styles.heading}>Your Overview</h1>
