@@ -144,7 +144,7 @@ export default async function PayoutDetailPage({
   const timeline = buildTimeline(payout.status);
 
   return (
-    <DashboardLayout>
+    <DashboardLayout activeItem="Payouts">
       <div className={styles.page}>
 
         {/* ── Top row: back link + action buttons ─────────────── */}

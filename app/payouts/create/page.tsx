@@ -123,7 +123,7 @@ export default function CreatePayoutBatchPage() {
   const showRemoveBtn = vendors.length > 1;
 
   return (
-    <DashboardLayout>
+    <DashboardLayout activeItem="Payouts">
       <div className={styles.page}>
 
         {/* Back link + heading */}

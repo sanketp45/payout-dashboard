@@ -1,0 +1,36 @@
+/* Column widths — keep in sync with ExceptionTableRow.module.css */
+:root {
+  --exception-col-amount:   110px;
+  --exception-col-reason:   170px;
+  --exception-col-failedOn: 130px;
+  --exception-col-retries:   70px;
+  --exception-col-status:   220px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  height: 40px;
+  padding-inline: 16px;
+  background-color: var(--pd-color-surface-subtle);
+  border-bottom: 1px solid var(--pd-color-border-default);
+  box-sizing: border-box;
+}
+
+.cell {
+  font-family: var(--pd-font-family);
+  font-size: var(--pd-font-size-xs);   /* 12px */
+  font-weight: 600;
+  color: var(--pd-color-text-secondary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.vendor    { flex: 1; }
+.amount    { width: var(--exception-col-amount);   text-align: right; }
+.reason    { width: var(--exception-col-reason); }
+.failedOn  { width: var(--exception-col-failedOn); }
+.retries   { width: var(--exception-col-retries);  text-align: center; }
+.status    { width: var(--exception-col-status); }

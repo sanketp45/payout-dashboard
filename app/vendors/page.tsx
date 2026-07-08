@@ -83,7 +83,7 @@ export default function VendorsPage() {
   }
 
   return (
-    <DashboardLayout>
+    <DashboardLayout activeItem="Vendors">
       <div className={styles.page}>
 
         {/* Heading row */}
